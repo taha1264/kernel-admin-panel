@@ -1,0 +1,90 @@
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+
+/* User detail page */
+.user-detail {
+  &__hero {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.25rem 0 1.75rem;
+  }
+
+  &__avatar {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 0.6rem;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  &__avatar-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 0.6rem;
+    flex-shrink: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+
+  &__roles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+  }
+
+  &__table-wrap {
+    overflow-x: auto;
+  }
+
+  &__table {
+    min-width: 46rem;
+
+    thead th {
+      white-space: nowrap;
+      font-size: 0.85rem;
+    }
+
+    tbody td {
+      vertical-align: middle;
+      padding-block: 0.9rem;
+    }
+
+    &.table-hover > tbody > tr:hover > * {
+      --bs-table-accent-bg: transparent;
+      --bs-table-hover-bg: rgba(115, 103, 240, 0.08);
+      background-color: rgba(115, 103, 240, 0.08);
+    }
+  }
+
+  &__action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #7367f0;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background: rgba(115, 103, 240, 0.12);
+    }
+  }
+}

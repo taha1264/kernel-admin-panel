@@ -1,0 +1,74 @@
+.course-payments {
+  overflow: hidden;
+
+  &__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+  }
+
+  &__search,
+  &__size {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  &__search .form-control {
+    width: 16rem;
+    max-width: 100%;
+    padding-inline-start: 2.2rem;
+  }
+
+  &__search-icon {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 0.8rem;
+    transform: translateY(-50%);
+    color: #b4b7bd;
+    pointer-events: none;
+  }
+
+  &__size .form-select,
+  &__size .form-control {
+    width: 5.5rem;
+  }
+
+  &__table-wrap {
+    overflow-x: auto;
+  }
+
+  &__table {
+    min-width: 46rem;
+
+    thead th {
+      white-space: nowrap;
+      font-size: 0.85rem;
+    }
+
+    tbody td {
+      vertical-align: middle;
+      padding-block: 0.9rem;
+    }
+
+    &.table-hover > tbody > tr:hover > * {
+      --bs-table-accent-bg: transparent;
+      --bs-table-hover-bg: rgba(115, 103, 240, 0.08);
+      background-color: rgba(115, 103, 240, 0.08);
+      color: inherit;
+    }
+
+  }
+
+  &__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.5rem 1.25rem;
+  }
+}

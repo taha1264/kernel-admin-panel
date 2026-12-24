@@ -1,0 +1,118 @@
+.course-comments {
+  overflow: hidden;
+
+  &__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+  }
+
+  &__search,
+  &__size {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  &__search .form-control {
+    width: 16rem;
+    max-width: 100%;
+    padding-inline-start: 2.2rem;
+  }
+
+  &__search-icon {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 0.8rem;
+    transform: translateY(-50%);
+    color: #b4b7bd;
+    pointer-events: none;
+  }
+
+  &__size .form-select,
+  &__size .form-control {
+    width: 5.5rem;
+  }
+
+  &__table-wrap {
+    overflow-x: auto;
+  }
+
+  &__table {
+    min-width: 42rem;
+
+    thead th {
+      white-space: nowrap;
+      font-size: 0.85rem;
+    }
+
+    tbody td {
+      vertical-align: middle;
+      padding-block: 0.9rem;
+    }
+
+    &.table-hover > tbody > tr:hover > * {
+      --bs-table-accent-bg: transparent;
+      --bs-table-hover-bg: rgba(115, 103, 240, 0.08);
+      background-color: rgba(115, 103, 240, 0.08);
+      color: inherit;
+    }
+
+    td:nth-child(3) {
+      max-width: 14rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+
+    button {
+      width: 2rem;
+      height: 2rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #b4b7bd;
+      border-radius: 0.357rem;
+      transition: color 0.15s ease, background-color 0.15s ease;
+      cursor: pointer;
+
+      &:hover {
+        color: #7367f0;
+        background: rgba(115, 103, 240, 0.12);
+      }
+
+      &:focus-visible {
+        outline: 2px solid #7367f0;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  &__slot {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  &__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.5rem 1.25rem;
+  }
+}

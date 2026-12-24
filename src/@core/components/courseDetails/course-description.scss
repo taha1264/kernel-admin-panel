@@ -1,0 +1,44 @@
+.course-description {
+  h1,
+  h2,
+  h3 {
+    color: var(--bs-heading-color, inherit);
+  }
+
+  p {
+    color: #b4b7bd;
+    line-height: 1.9;
+  }
+
+  ul,
+  ol {
+    padding-inline-start: 2rem;
+    margin: 1.5rem 0;
+
+    li {
+      margin-bottom: 0.9rem;
+      color: #b4b7bd;
+    }
+
+    li::marker {
+      color: #ffc107;
+      font-size: 1.2em;
+    }
+  }
+
+  .course-callout {
+    background: #f1f0ff;
+    color: #5e5873;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    margin: 2rem auto;
+    max-width: 92%;
+    border-inline-start: 4px solid #7367f0;
+
+    .course-callout-title {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #7367f0;
+    }
+  }
+}
